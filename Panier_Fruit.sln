@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Panier_Fruit", "Panier_Fruit.csproj", "{A29BB564-C862-465B-A0EB-3F3039911308}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A29BB564-C862-465B-A0EB-3F3039911308}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A29BB564-C862-465B-A0EB-3F3039911308}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A29BB564-C862-465B-A0EB-3F3039911308}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A29BB564-C862-465B-A0EB-3F3039911308}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C436EC07-1962-458B-8FE4-89E41E78596F}
+	EndGlobalSection
+EndGlobal
